@@ -16,9 +16,9 @@
 	datalad-id = 9fd3935b-2ff9-48de-95d8-139c65053dba
 [submodule "derivatives/nidm_4.5.0"]
 	path = derivatives/nidm_4.5.0
-	url = git@github.com:https:abitecaltech-test1/test1-derivatives-babs-fsl-nidm4.5.0
+	url = git@github.com:abitecaltech-test1/test1-derivatives-nidm_4.5.0
 	datalad-id = cd6b5dfb-5236-4483-ae2b-8f5beae69724
 [submodule "derivatives/babs-fsl-nidm4.5.0"]
 	path = derivatives/babs-fsl-nidm4.5.0
-	url = ./derivatives/babs-fsl-nidm4.5.0
+	url = git@github.com:abitecaltech-test1/test1-derivatives-babs-fsl-nidm4.5.0
 	datalad-id = 44086cd8-90a9-407a-be59-d0c1a0389776
